@@ -1,0 +1,6 @@
+{
+  "name": "Apex Velocity",
+  "description": "High-speed 3D car racing game featuring realistic OpenGL ES 3D tracks, supercars, drift physics, nitro boost, AI rivals, and live 3D garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

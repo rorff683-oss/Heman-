@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Apex Velocity</string>
+    <string name="cd_track_preview">Track preview image</string>
+    <string name="cd_pause">Pause race</string>
+    <string name="cd_camera">Switch camera angle</string>
+    <string name="cd_mute">Toggle sound</string>
+    <string name="cd_steer_left">Steer left</string>
+    <string name="cd_steer_right">Steer right</string>
+    <string name="cd_brake">Brake or drift</string>
+    <string name="cd_gas">Accelerate</string>
+    <string name="cd_nitro">Activate nitro boost</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_garage">Open garage</string>
+</resources>
